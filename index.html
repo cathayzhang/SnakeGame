@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🐍 贪吃蛇游戏</h1>
+            <div class="game-info">
+                <div class="score-display">
+                    <span>得分: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="high-score-display">
+                    <span>最高分: </span>
+                    <span id="highScore">0</span>
+                </div>
+            </div>
+        </header>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="game-overlay" id="gameOverlay">
+                <div class="game-over-screen" id="gameOverScreen">
+                    <h2>游戏结束！</h2>
+                    <p>最终得分: <span id="finalScore">0</span></p>
+                    <button id="restartBtn" class="game-btn">重新开始</button>
+                </div>
+                <div class="start-screen" id="startScreen">
+                    <h2>贪吃蛇游戏</h2>
+                    <p>使用方向键控制蛇的移动</p>
+                    <button id="startBtn" class="game-btn">开始游戏</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-controls">
+            <div class="control-buttons">
+                <button id="pauseBtn" class="control-btn">暂停</button>
+                <button id="resetBtn" class="control-btn">重置</button>
+            </div>
+            <div class="game-settings">
+                <label for="speedSelect">游戏速度:</label>
+                <select id="speedSelect">
+                    <option value="150">慢速</option>
+                    <option value="100" selected>正常</option>
+                    <option value="70">快速</option>
+                    <option value="50">极速</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="game-instructions">
+            <h3>游戏说明</h3>
+            <ul>
+                <li>使用方向键（↑↓←→）控制蛇的移动</li>
+                <li>吃到红色食物可以增长并获得分数</li>
+                <li>撞到墙壁或自己的身体游戏结束</li>
+                <li>可以调整游戏速度来挑战自己</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
